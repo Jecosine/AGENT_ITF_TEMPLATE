@@ -1,0 +1,5 @@
+agents:
+  - name: chat
+    description: "Default chat agent"
+  - name: vision
+    description: "Vision agent example"
